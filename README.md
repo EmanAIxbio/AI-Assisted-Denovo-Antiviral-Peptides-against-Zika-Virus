@@ -98,4 +98,14 @@ The original target protein structure was obtained from the Protein Data Bank (P
 
 The repository provides supporting structural files, computational outputs and simulation-related data to facilitate independent examination and reproducibility of the computational workflow.
 
-Users should consult the associated manuscript for detailed methodological descriptions and parameter settings.
+## Author Contact Information
+
+Eman Fatima (E.F.): eman.202204127@gcuf.edu.pk
+
+Iqra Muneer (I.M.): iqramuneer05@gmail.com
+
+Muhammad Qasim (M.Q.): qasimawan@gcuf.edu.pk
+
+Muhammad Tahir Ul Qamar (M.T.Q.): tahirulqamar@gcuf.edu.pk
+
+Usman Ali Ashfaq (U.A.A.): ashfaqua@gcuf.edu.pk
