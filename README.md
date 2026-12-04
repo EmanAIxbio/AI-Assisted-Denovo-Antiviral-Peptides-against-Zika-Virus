@@ -1,7 +1,5 @@
 # AI-Assisted De Novo Antiviral Peptide Design Against Zika Virus NS5 RNA-Dependent RNA Polymerase
 
-## Project Overview
-
 This repository contains the supporting computational datasets, structural models, designed peptide sequences, molecular docking outputs, molecular dynamics simulation files and associated analysis results of novel antiviral peptides targeting the RNA-dependent RNA polymerase (RdRp) domain of the Zika virus NS5 protein.
 
 ## Research Objectives
