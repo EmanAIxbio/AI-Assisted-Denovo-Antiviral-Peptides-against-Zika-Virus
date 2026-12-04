@@ -104,13 +104,8 @@ Eman Fatima (E.F.): eman.202204127@gcuf.edu.pk
 
 Iqra Muneer (I.M.): iqramuneer05@gmail.com
 
-Muhammad Qasim (M.Q.): qasimawan@gcuf.edu.pk
-
 Muhammad Tahir Ul Qamar (M.T.Q.): tahirulqamar@gcuf.edu.pk
 
-Usman Ali Ashfaq (U.A.A.): ashfaqua@gcuf.edu.pk
-
-Muhammad Shareef Masoud (M.S.M): masoudshareef@gcuf.edu.pk (Correspondence)
 ## Institutional Affiliation
 
 Department of Bioinformatics and Biotechnology, Government College University Faisalabad (GCUF), Faisalabad 38000, Pakistan.
