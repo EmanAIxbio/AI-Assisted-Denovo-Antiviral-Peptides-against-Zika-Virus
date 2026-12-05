@@ -40,19 +40,6 @@ The MD directory includes:
 
 Contains the prepared Zika virus NS5 RdRp receptor structure used for Peptide generation and molecular docking.
 
-## Molecular Dynamics Simulation Details
-
-Molecular dynamics simulations were performed using GROMACS with the CHARMM force field and TIP3P water model.
-
-The simulation protocol included:
-
-- Energy minimization.
-- NVT equilibration.
-- NPT equilibration.
-- 100 ns production simulations.
-
-The trajectory analysis included RMSD, RMSF, solvent-accessible surface area (SASA), radius of gyration, hydrogen-bond analysis and MM/PBSA or MM/GBSA calculations, where applicable.
-
 ## Author Contact Information
 
 Ms. Eman Fatima: eman.202204127@gcuf.edu.pk
