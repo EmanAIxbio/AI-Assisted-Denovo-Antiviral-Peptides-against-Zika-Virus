@@ -1,33 +1,10 @@
 # AI-Assisted De Novo Antiviral Peptide Design Against Zika Virus NS5 RNA-Dependent RNA Polymerase
 
-This repository contains the supporting computational datasets, structural models, designed peptide sequences, molecular docking outputs, molecular dynamics simulation files and associated analysis results of novel antiviral peptides targeting the RNA-dependent RNA polymerase (RdRp) domain of the Zika virus NS5 protein.
-
-## Research Objectives
-
-The study aimed to:
-
-- Generate novel peptide structural designs using RFdiffusion.
-- Optimize amino acid sequences using ProteinMPNN.
-- Evaluate predicted peptide structures.
-- Investigate peptide–protein interactions through molecular docking.
-- Examine the structural stability of selected peptide–protein complexes through molecular dynamics simulations.
-- Characterize structural fluctuations, solvent accessibility, molecular interactions and binding-related energetic properties.
-
-## Computational Methodology
-
-The computational workflow involved the following stages:
-
-1. Target protein structure preparation using the Zika virus NS5 RdRp structure (PDB ID: 6LD4).
-2. AI-assisted peptide backbone generation using RFdiffusion.
-3. Peptide sequence design using ProteinMPNN.
-4. Structural prediction and evaluation.
-5. Molecular docking using ClusPro.
-6. Molecular dynamics simulations using GROMACS.
-7. Structural stability and binding-energy analysis.
+This repository contains the supporting computational datasets, structural models, designed peptide sequences, molecular docking outputs, molecular dynamics simulation files, and associated analysis results of novel antiviral peptides targeting the RNA-dependent RNA polymerase (RdRp) domain of the Zika virus NS5 protein.
 
 ## Repository Structure
 
-### 1. Peptide_Design/
+### 1. Peptide_Design
 
 Contains the computational peptide-design outputs, including:
 
@@ -35,7 +12,7 @@ Contains the computational peptide-design outputs, including:
 - ProteinMPNN/RFdiffusion-associated peptide sequence data (`design.fasta`).
 - Selected peptide sequences (`Selected_Peptide_Sequences.md`).
 
-### 2. Molecular_Docking/
+### 2. Molecular_Docking
 
 Contains the molecular docking datasets and interaction visualizations, including:
 
@@ -43,7 +20,7 @@ Contains the molecular docking datasets and interaction visualizations, includin
 - `Interaction_Figures/`: Peptide–protein interaction visualizations and pymol sessions of selected complex.
 - `input.pdb`: Docking input structure.
 
-### 3. MD_Simulation/
+### 3. MD_Simulation
 
 Contains molecular dynamics simulation inputs and supporting results.
 
@@ -76,36 +53,14 @@ The simulation protocol included:
 
 The trajectory analysis included RMSD, RMSF, solvent-accessible surface area (SASA), radius of gyration, hydrogen-bond analysis and MM/PBSA or MM/GBSA calculations, where applicable.
 
-## Software and Computational Tools
-
-- RFdiffusion
-- ProteinMPNN
-- AlphaFold
-- ClusPro
-- GROMACS
-- PyMOL
-- PDB Sum
-
-## Data Availability
-
-The computational datasets supporting the findings of this study are provided in this public repository.
-
-The repository includes designed peptide sequences, selected structural models, molecular docking outputs, peptide–protein interaction figures, molecular dynamics simulation data and associated analysis results.
-
-The original target protein structure was obtained from the Protein Data Bank (PDB accession: 6LD4).
-
-## Reproducibility
-
-The repository provides supporting structural files, computational outputs and simulation-related data to facilitate independent examination and reproducibility of the computational workflow.
-
 ## Author Contact Information
 
-Eman Fatima (E.F.): eman.202204127@gcuf.edu.pk
+Ms. Eman Fatima: eman.202204127@gcuf.edu.pk
 
-Iqra Muneer (I.M.): iqramuneer05@gmail.com
+Ms. Iqra Muneer: iqramuneer05@gmail.com
 
-Muhammad Tahir Ul Qamar (M.T.Q.): tahirulqamar@gcuf.edu.pk
+Dr. Muhammad Tahir Ul Qamar: tahirulqamar@gcuf.edu.pk
 
-## Institutional Affiliation
+## Citation 
 
-Department of Bioinformatics and Biotechnology, Government College University Faisalabad (GCUF), Faisalabad 38000, Pakistan.
+Manuscript under reviw.
